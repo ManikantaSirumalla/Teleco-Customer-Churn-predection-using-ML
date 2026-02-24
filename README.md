@@ -1,6 +1,5 @@
 # 🎯 Customer Churn Prediction Project
-
-**Course:** DATA 602 - Advanced Machine Learning  
+  
 **Objective:** Predict telecommunications customer churn with ≥85% recall  
 **Dataset:** IBM Telco Customer Churn (7,043 customers)
 
